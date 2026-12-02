@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [{"type":"command","powershell":"& ./.github/hooks/loop-dog/loop-dog.exe","timeoutSec":10}],
+    "postToolUse": [{"type":"command","powershell":"& ./.github/hooks/loop-dog/loop-dog.exe","timeoutSec":10}],
+    "subagentStop": [{"type":"command","powershell":"& ./.github/hooks/loop-dog/loop-dog.exe","timeoutSec":10}]
+  }
+}
